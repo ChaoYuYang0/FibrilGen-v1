@@ -191,7 +191,7 @@ Figure 5. FibrilGen/MD workflow for hypothesising fibril structures. (a) Initial
 Pre-assembled backbone hydrogen bonding and side-chain packing are critical to maintaining the fibril structure (in solvent) over a long molecular dynamics simulation. It is reasonable to confirm that an energy-minimised 2 × 2 unit has valid inter-peptide backbone hydrogen bonds and side-chain packing (Figure 5b). If the 2 × 2 unit is stable, we ask whether it can assemble into the target fibril geometry (Figure 5c), and then whether the fibril structure is thermodynamically stable in molecular dynamics simulation (Figure 5d). To enhance structure stability during heating equilibration, we suggest applying a constraint potential between the central $C_\alpha$ atoms of consecutive beta-strands. A restraint file for the Amber molecular dynamics package, under option nmropt=1, is exemplified in demo/FibrilGen-MD/write_restraint.py
 
 ## Acknowledgements
-The author thank Prof. Alberto Saiani, Prof. Aline Miller and Prof. Richard Bryce for their support; Prof. Sarah Harris, Prof. Sam Hay, and Dr Jas Kalayan for insightful discussions.
+The author thanks Prof. Alberto Saiani, Prof. Aline Miller, Prof. Richard Bryce, and Mr Jinhao Liu for their support; Prof. Sarah Harris, Prof. Sam Hay, and Dr Jas Kalayan for insightful discussions.
 
 ## Contact information
 Any feedback, comments, and suggestions are welcome. Please use GitHub issues or email Chao-Yu Yang at cherryyang0215@gmail.com.
